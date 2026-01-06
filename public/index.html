@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini VS Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">⚡ CodeCollab – Real-Time Collaborative Code Editor</div>
+
+
+<div id="status">
+  <span id="roomInfo"></span>
+  <button id="copyLink">Copy Invite Link</button>
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="container">
+
+  <!-- FILE EXPLORER -->
+  <div class="files">
+    <button id="newFileBtn">➕ New File</button>
+    <ul id="fileList"></ul>
+  </div>
+
+  <!-- EDITOR + OUTPUT -->
+  <div class="editor-area">
+    <div class="editor-toolbar">
+      <button id="runBtn">▶ Run</button>
+    </div>
+
+    <div id="editor"></div>
+
+    <div class="output">
+      <div class="output-header">📤 Output</div>
+      <pre id="outputArea"></pre>
+    </div>
+  </div>
+
+  <!-- CHAT -->
+  <div class="chat">
+    <div class="chat-header">💬 Chat</div>
+    <div id="messages"></div>
+    <input id="chatInput" placeholder="Type message & press Enter">
+  </div>
+
+</div>
+
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="https://unpkg.com/monaco-editor@0.45.0/min/vs/loader.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
